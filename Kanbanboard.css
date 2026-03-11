@@ -1,0 +1,47 @@
+body {
+    background-color: beige;
+}
+
+div {
+    height: 480px;
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    height: 200px;
+    width: 100%;
+}
+
+.cont1 {
+    background-color: aqua;
+    margin: 10px;
+    border: 1px solid black;
+    width: 50%;
+
+}
+
+.cont2 {
+    background-color: lightcoral;
+    margin: 10px;
+    border: 1px solid black;
+    width: 50%;
+
+}
+
+.cont3 {
+    background-color: lightslategray;
+    margin: 10px;
+    border: 1px solid black;
+    width: 50%;
+
+}
+
+header {
+    text-align: center;
+    color: brown;
+}
+
+li {
+    padding: 5%;
+}
